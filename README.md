@@ -15,7 +15,7 @@ R. Kobayashi, *"Modeling and numerical simulations of dendritic crystal growth"*
 
 [▶ デモを開く](https://yomei-o.github.io/snow_wasm/)
 
-[▶ デモを開く](https://yomei-o.github.io/snowflake_cpp/wasmdis/)
+[▶ デモを開く](https://yomei-o.github.io/snowflake_cpp/wasmdist/)
 
 スライダーで異方性・過冷却などを変えながら、結晶が育つ様子をリアルタイムで観察できます。
 
