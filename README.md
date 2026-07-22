@@ -13,7 +13,6 @@ R. Kobayashi, *"Modeling and numerical simulations of dendritic crystal growth"*
 
 ## 🎮 オンラインデモ
 
-[▶ デモを開く](https://yomei-o.github.io/snow_wasm/)
 
 [▶ デモを開く](https://yomei-o.github.io/snowflake_cpp/wasmdist/)
 
