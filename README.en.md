@@ -13,7 +13,7 @@ R. Kobayashi, *"Modeling and numerical simulations of dendritic crystal growth"*
 
 ## 🎮 Live demo
 
-[▶ Open the demo](https://yomei-o.github.io/snow_wasm/snowflake_cpp/wasmdist/)
+[▶ Open the demo](https://yomei-o.github.io/snowflake_cpp/wasmdist/)
 
 Tweak anisotropy, supercooling and more with the sliders and watch the crystal grow in real time.
 
